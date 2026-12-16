@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Formember</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>◈ Formember</strong><button hidden id="lock">Lock</button></header>
+<p id="status" role="status"></p>
+<form id="gate" hidden>
+<h1 id="title"></h1>
+<p id="intro"></p>
+<input id="pass" type="password" required placeholder="Passphrase" aria-label="Passphrase">
+<button class="primary" id="start">Unlock</button>
+</form>
+<main hidden>
+<section><b id="host"></b><button id="toggle"></button></section>
+<p id="note"></p>
+<input type="search" id="query" placeholder="Search every site, question or answer" aria-label="Search drafts">
+<section><select id="scope" aria-label="Filter"><option value="all">All sites</option><option value="here">This page</option><option value="paste">Long pastes</option></select><small id="count"></small></section>
+<div id="list"></div>
+<details><summary>Privacy &amp; storage</summary>
+<p>Saving is on until you lock or restart the browser. Only enable trusted sites. Sensitive text can still be saved. Permissions may cover other ports on the same host.</p>
+<label>Keep versions <select id="days"><option>1</option><option>7</option><option>14</option><option>30</option><option>90</option></select> days</label>
+<div id="sites"></div>
+<button id="export">Export visible drafts (.md)</button>
+<button id="clear">Delete all drafts</button></details>
+</main>
+<script src="policy.js"></script><script src="popup.js"></script></html>
